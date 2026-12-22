@@ -1,0 +1,20 @@
+.github/
+.vscode/
+
+# Compiler files
+cache/
+!out/
+out/*
+!out/Assistant.sol/
+
+# Ignores development broadcast logs
+broadcast
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# Claude
+.claude/
